@@ -56,3 +56,4 @@ Automated and verified development entries.
 - `2026-12-02 23:43:58 +0530`: refactor(core): decouple dispatcher from worker thread pool
 - `2026-12-02 23:53:58 +0530`: test(e2e): add regression assertions for nested flags
 - `2026-12-03 00:03:58 +0530`: docs(api): document sub-command execution lifecycle
+- `2026-12-03 00:13:58 +0530`: test(e2e): add regression assertions for nested flags
