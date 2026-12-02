@@ -54,3 +54,4 @@ Automated and verified development entries.
 - `2026-12-01 02:53:31 +0530`: refactor(plugin): isolate dynamic module loader boundaries
 - `2026-12-01 03:03:31 +0530`: fix(scanner): correct edge-case handling in regex stream buffer
 - `2026-12-02 23:43:58 +0530`: refactor(core): decouple dispatcher from worker thread pool
+- `2026-12-02 23:53:58 +0530`: test(e2e): add regression assertions for nested flags
