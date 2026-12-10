@@ -65,3 +65,4 @@ Automated and verified development entries.
 - `2026-12-10 11:24:31 +0530`: refactor(plugin): isolate dynamic module loader boundaries
 - `2026-12-10 12:27:31 +0530`: fix(parser): handle trailing delimiters in input streams
 - `2026-12-10 13:28:31 +0530`: feat(cli): enhance argument parser error recovery
+- `2026-12-11 02:01:45 +0530`: docs(api): document sub-command execution lifecycle
