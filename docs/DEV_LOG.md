@@ -69,3 +69,4 @@ Automated and verified development entries.
 - `2026-12-11 02:11:45 +0530`: refactor(plugin): isolate dynamic module loader boundaries
 - `2026-12-11 02:21:46 +0530`: fix(scanner): correct edge-case handling in regex stream buffer
 - `2026-12-11 02:31:46 +0530`: feat(output): format tabular reporting for terminal width
+- `2026-12-12 01:03:21 +0530`: feat(cli): enhance argument parser error recovery
