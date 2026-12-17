@@ -72,3 +72,4 @@ Automated and verified development entries.
 - `2026-12-12 01:03:21 +0530`: feat(cli): enhance argument parser error recovery
 - `2026-12-12 01:13:21 +0530`: refactor(plugin): isolate dynamic module loader boundaries
 - `2026-12-13 09:50:40 +0530`: refactor(plugin): isolate dynamic module loader boundaries
+- `2026-12-17 12:00:42 +0530`: fix(scanner): correct edge-case handling in regex stream buffer
