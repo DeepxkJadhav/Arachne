@@ -83,3 +83,4 @@ Automated and verified development entries.
 - `2026-12-29 09:41:55 +0530`: feat(cli): enhance argument parser error recovery
 - `2026-12-29 09:51:55 +0530`: chore(telemetry): refine trace metrics aggregation
 - `2026-12-29 10:01:55 +0530`: test(e2e): add regression assertions for nested flags
+- `2026-12-29 10:11:56 +0530`: refactor(core): decouple dispatcher from worker thread pool
